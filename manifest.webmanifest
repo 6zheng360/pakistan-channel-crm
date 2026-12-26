@@ -1,0 +1,17 @@
+{
+  "name": "Pakistan Channel CRM 2.0",
+  "short_name": "Channel CRM",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f3f6f8",
+  "theme_color": "#123b5d",
+  "description": "本地渠道伙伴管理工具",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
